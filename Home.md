@@ -1,0 +1,1 @@
+Welcome to the Engineered Aggression Wiki! Here we will store the documentation used in both our research and the system design. This Wiki is open for additions, debate, review within the Engineered Aggression team. Please refer to this documentation for guidelines, templates, and notes regarding the system Design and Specifications. 
