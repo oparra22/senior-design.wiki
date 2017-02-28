@@ -1,1 +1,11 @@
-This page will hold informatino regarding communication between the GUI and the Embedded firmware. 
+This page will hold information regarding communication between the GUI and the Embedded firmware. 
+
+# Old System
+## class variables
++comPort - type:SerialPort , Purpose:
++RecvBuffer - type: byte[], Initialized: byte[0xFFFF] , Purpose: 
++RecvCurIndex - type: int, Initialized: 0 , Purpose: Holds the Index Value of the Buffer
++
++
++
+# New System
