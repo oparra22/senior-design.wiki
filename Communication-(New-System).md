@@ -1,0 +1,1 @@
+This page will hold informatino regarding communication between the GUI and the Embedded firmware. 
