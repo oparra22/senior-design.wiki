@@ -1,0 +1,1 @@
+This page will discuss the Fron-End of the GUI, Mostly the menus, the buttons, and user interaction. 
